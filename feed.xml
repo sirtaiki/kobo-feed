@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-  <channel>
-    <title>Evening Briefing</title>
-    <link>https://sirtaiki.github.io/kobo-feed/</link>
-    <description>A daily evening briefing on geopolitics, the economy, Europe and the Balkans.</description>
-    <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:45:00 +0100</lastBuildDate>
-    <item>
-      <title>Evening Briefing - 2026-12-19</title>
-      <link>https://sirtaiki.github.io/kobo-feed/</link>
-      <guid>https://sirtaiki.github.io/kobo-feed/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:45:00 +0100</pubDate>
-      <description>Iran escalates tanker attacks in Hormuz as the ECB and Bank of Japan raise rates, Hungary lifts its veto on Ukraine and Moldova's EU talks, the EU pledges aid to Serbia after the Baric blast, and France passes its 2027 budget while Germany buys half of tank maker KNDS.</description>
-    </item>
-  </channel>
+<channel>
+<title>Evening Briefing</title>
+<link>https://sirtaiki.github.io/kobo-feed/</link>
+<description>Daily evening briefing on geopolitics, economics and Europe/Balkans.</description>
+<language>en</language>
+<lastBuildDate>Sun, 20 Dec 2026 20:47:00 +0100</lastBuildDate>
+<item>
+<title>Evening Briefing - 2026-12-20</title>
+<link>https://sirtaiki.github.io/kobo-feed/</link>
+<guid>https://sirtaiki.github.io/kobo-feed/</guid>
+<pubDate>Sun, 20 Dec 2026 20:47:00 +0100</pubDate>
+<description>US intelligence blames Russia's GRU for Serbia's Baric factory blast, Hormuz tanker attacks lift Brent to 90 dollars, the ECB and BoJ join the Fed in hiking rates, the EU opens its final accession clusters for Ukraine and Moldova, and France meets cost-of-living protests with 70,000 police.</description>
+</item>
+</channel>
 </rss>
